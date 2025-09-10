@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "VTbLjguI7YA=",
+  "success": true,
+  "projectFilePath": "E:\\!РПМ\\КУРСОВОЙ ПРОЕКТ\\ver1\\ver1\\ver1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\svpru\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.16\\microsoft.windowsdesktop.app.ref.8.0.16.nupkg.sha512",
+    "C:\\Users\\svpru\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.16\\microsoft.netcore.app.ref.8.0.16.nupkg.sha512",
+    "C:\\Users\\svpru\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.16\\microsoft.aspnetcore.app.ref.8.0.16.nupkg.sha512",
+    "C:\\Users\\svpru\\.nuget\\packages\\microsoft.netcore.app.host.win-x86\\8.0.16\\microsoft.netcore.app.host.win-x86.8.0.16.nupkg.sha512"
+  ],
+  "logs": []
+}

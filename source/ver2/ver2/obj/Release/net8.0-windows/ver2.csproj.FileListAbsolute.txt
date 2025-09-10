@@ -1,0 +1,42 @@
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\ver2\ver2\bin\Release\net8.0-windows\ver2.exe
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\ver2\ver2\bin\Release\net8.0-windows\ver2.deps.json
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\ver2\ver2\bin\Release\net8.0-windows\ver2.runtimeconfig.json
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\ver2\ver2\bin\Release\net8.0-windows\ver2.dll
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\ver2\ver2\bin\Release\net8.0-windows\ver2.pdb
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\ver2\ver2\obj\Release\net8.0-windows\ver2.Main.resources
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\ver2\ver2\obj\Release\net8.0-windows\ver2.Properties.Resources.resources
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\ver2\ver2\obj\Release\net8.0-windows\ver2.Register.resources
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\ver2\ver2\obj\Release\net8.0-windows\ver2.Settings.resources
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\ver2\ver2\obj\Release\net8.0-windows\ver2.StartScreen.resources
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\ver2\ver2\obj\Release\net8.0-windows\ver2.Top.resources
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\ver2\ver2\obj\Release\net8.0-windows\ver2.csproj.GenerateResource.cache
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\ver2\ver2\obj\Release\net8.0-windows\ver2.GeneratedMSBuildEditorConfig.editorconfig
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\ver2\ver2\obj\Release\net8.0-windows\ver2.AssemblyInfoInputs.cache
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\ver2\ver2\obj\Release\net8.0-windows\ver2.AssemblyInfo.cs
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\ver2\ver2\obj\Release\net8.0-windows\ver2.csproj.CoreCompileInputs.cache
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\ver2\ver2\obj\Release\net8.0-windows\ver2.dll
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\ver2\ver2\obj\Release\net8.0-windows\refint\ver2.dll
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\ver2\ver2\obj\Release\net8.0-windows\ver2.pdb
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\ver2\ver2\obj\Release\net8.0-windows\ver2.genruntimeconfig.cache
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\ver2\ver2\obj\Release\net8.0-windows\ref\ver2.dll
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\Диск курсовой Прудникова 319-3\source\ver2\ver2\bin\Release\net8.0-windows\ver2.exe
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\Диск курсовой Прудникова 319-3\source\ver2\ver2\bin\Release\net8.0-windows\ver2.deps.json
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\Диск курсовой Прудникова 319-3\source\ver2\ver2\bin\Release\net8.0-windows\ver2.runtimeconfig.json
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\Диск курсовой Прудникова 319-3\source\ver2\ver2\bin\Release\net8.0-windows\ver2.dll
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\Диск курсовой Прудникова 319-3\source\ver2\ver2\bin\Release\net8.0-windows\ver2.pdb
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\Диск курсовой Прудникова 319-3\source\ver2\ver2\obj\Release\net8.0-windows\ver2.Main.resources
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\Диск курсовой Прудникова 319-3\source\ver2\ver2\obj\Release\net8.0-windows\ver2.Properties.Resources.resources
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\Диск курсовой Прудникова 319-3\source\ver2\ver2\obj\Release\net8.0-windows\ver2.Register.resources
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\Диск курсовой Прудникова 319-3\source\ver2\ver2\obj\Release\net8.0-windows\ver2.Settings.resources
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\Диск курсовой Прудникова 319-3\source\ver2\ver2\obj\Release\net8.0-windows\ver2.StartScreen.resources
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\Диск курсовой Прудникова 319-3\source\ver2\ver2\obj\Release\net8.0-windows\ver2.Top.resources
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\Диск курсовой Прудникова 319-3\source\ver2\ver2\obj\Release\net8.0-windows\ver2.csproj.GenerateResource.cache
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\Диск курсовой Прудникова 319-3\source\ver2\ver2\obj\Release\net8.0-windows\ver2.GeneratedMSBuildEditorConfig.editorconfig
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\Диск курсовой Прудникова 319-3\source\ver2\ver2\obj\Release\net8.0-windows\ver2.AssemblyInfoInputs.cache
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\Диск курсовой Прудникова 319-3\source\ver2\ver2\obj\Release\net8.0-windows\ver2.AssemblyInfo.cs
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\Диск курсовой Прудникова 319-3\source\ver2\ver2\obj\Release\net8.0-windows\ver2.csproj.CoreCompileInputs.cache
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\Диск курсовой Прудникова 319-3\source\ver2\ver2\obj\Release\net8.0-windows\ver2.dll
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\Диск курсовой Прудникова 319-3\source\ver2\ver2\obj\Release\net8.0-windows\refint\ver2.dll
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\Диск курсовой Прудникова 319-3\source\ver2\ver2\obj\Release\net8.0-windows\ver2.pdb
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\Диск курсовой Прудникова 319-3\source\ver2\ver2\obj\Release\net8.0-windows\ver2.genruntimeconfig.cache
+E:\!РПМ\КУРСОВОЙ ПРОЕКТ\Диск курсовой Прудникова 319-3\source\ver2\ver2\obj\Release\net8.0-windows\ref\ver2.dll

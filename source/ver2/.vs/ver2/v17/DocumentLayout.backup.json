@@ -1,0 +1,315 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{752536B6-DF02-43E3-88ED-327D3ADB1DBB}|ver2\\ver2.csproj|e:\\!\u0440\u043F\u043C\\\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\ver2\\ver2\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{752536B6-DF02-43E3-88ED-327D3ADB1DBB}|ver2\\ver2.csproj|solutionrelative:ver2\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{752536B6-DF02-43E3-88ED-327D3ADB1DBB}|ver2\\ver2.csproj|e:\\!\u0440\u043F\u043C\\\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\ver2\\ver2\\register.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{752536B6-DF02-43E3-88ED-327D3ADB1DBB}|ver2\\ver2.csproj|solutionrelative:ver2\\register.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{752536B6-DF02-43E3-88ED-327D3ADB1DBB}|ver2\\ver2.csproj|e:\\!\u0440\u043F\u043C\\\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\ver2\\ver2\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{752536B6-DF02-43E3-88ED-327D3ADB1DBB}|ver2\\ver2.csproj|solutionrelative:ver2\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\bin\\Debug\\net8.0-windows\\users.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ver2\\bin\\Debug\\net8.0-windows\\users.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{752536B6-DF02-43E3-88ED-327D3ADB1DBB}|ver2\\ver2.csproj|E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{752536B6-DF02-43E3-88ED-327D3ADB1DBB}|ver2\\ver2.csproj|solutionrelative:ver2\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{752536B6-DF02-43E3-88ED-327D3ADB1DBB}|ver2\\ver2.csproj|e:\\!\u0440\u043F\u043C\\\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\ver2\\ver2\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{752536B6-DF02-43E3-88ED-327D3ADB1DBB}|ver2\\ver2.csproj|solutionrelative:ver2\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{752536B6-DF02-43E3-88ED-327D3ADB1DBB}|ver2\\ver2.csproj|e:\\!\u0440\u043F\u043C\\\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\ver2\\ver2\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{752536B6-DF02-43E3-88ED-327D3ADB1DBB}|ver2\\ver2.csproj|solutionrelative:ver2\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{752536B6-DF02-43E3-88ED-327D3ADB1DBB}|ver2\\ver2.csproj|e:\\!\u0440\u043F\u043C\\\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\ver2\\ver2\\top.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{752536B6-DF02-43E3-88ED-327D3ADB1DBB}|ver2\\ver2.csproj|solutionrelative:ver2\\top.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{752536B6-DF02-43E3-88ED-327D3ADB1DBB}|ver2\\ver2.csproj|e:\\!\u0440\u043F\u043C\\\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\ver2\\ver2\\startscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{752536B6-DF02-43E3-88ED-327D3ADB1DBB}|ver2\\ver2.csproj|solutionrelative:ver2\\startscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{752536B6-DF02-43E3-88ED-327D3ADB1DBB}|ver2\\ver2.csproj|e:\\!\u0440\u043F\u043C\\\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\ver2\\ver2\\settings.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{752536B6-DF02-43E3-88ED-327D3ADB1DBB}|ver2\\ver2.csproj|solutionrelative:ver2\\settings.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{752536B6-DF02-43E3-88ED-327D3ADB1DBB}|ver2\\ver2.csproj|E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\startscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{752536B6-DF02-43E3-88ED-327D3ADB1DBB}|ver2\\ver2.csproj|solutionrelative:ver2\\startscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{752536B6-DF02-43E3-88ED-327D3ADB1DBB}|ver2\\ver2.csproj|E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{752536B6-DF02-43E3-88ED-327D3ADB1DBB}|ver2\\ver2.csproj|solutionrelative:ver2\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{752536B6-DF02-43E3-88ED-327D3ADB1DBB}|ver2\\ver2.csproj|E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{752536B6-DF02-43E3-88ED-327D3ADB1DBB}|ver2\\ver2.csproj|solutionrelative:ver2\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{752536B6-DF02-43E3-88ED-327D3ADB1DBB}|ver2\\ver2.csproj|e:\\!\u0440\u043F\u043C\\\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\ver2\\ver2\\startscreen.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{752536B6-DF02-43E3-88ED-327D3ADB1DBB}|ver2\\ver2.csproj|solutionrelative:ver2\\startscreen.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{752536B6-DF02-43E3-88ED-327D3ADB1DBB}|ver2\\ver2.csproj|e:\\!\u0440\u043F\u043C\\\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\ver2\\ver2\\main.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{752536B6-DF02-43E3-88ED-327D3ADB1DBB}|ver2\\ver2.csproj|solutionrelative:ver2\\main.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{752536B6-DF02-43E3-88ED-327D3ADB1DBB}|ver2\\ver2.csproj|E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\top.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{752536B6-DF02-43E3-88ED-327D3ADB1DBB}|ver2\\ver2.csproj|solutionrelative:ver2\\top.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{752536B6-DF02-43E3-88ED-327D3ADB1DBB}|ver2\\ver2.csproj|e:\\!\u0440\u043F\u043C\\\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442\\ver2\\ver2\\top.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{752536B6-DF02-43E3-88ED-327D3ADB1DBB}|ver2\\ver2.csproj|solutionrelative:ver2\\top.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "users.json",
+              "DocumentMoniker": "E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\bin\\Debug\\net8.0-windows\\users.json",
+              "RelativeDocumentMoniker": "ver2\\bin\\Debug\\net8.0-windows\\users.json",
+              "ToolTip": "E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\bin\\Debug\\net8.0-windows\\users.json",
+              "RelativeToolTip": "ver2\\bin\\Debug\\net8.0-windows\\users.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAACoBAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-06T19:45:26.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Register.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\Register.cs",
+              "RelativeDocumentMoniker": "ver2\\Register.cs",
+              "ToolTip": "E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\Register.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "ver2\\Register.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T09:55:06.987Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Top.cs [Design]",
+              "DocumentMoniker": "E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\Top.cs",
+              "RelativeDocumentMoniker": "ver2\\Top.cs",
+              "ToolTip": "E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\Top.cs [Design]",
+              "RelativeToolTip": "ver2\\Top.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T09:55:39.54Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Register.Designer.cs",
+              "DocumentMoniker": "E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\Register.Designer.cs",
+              "RelativeDocumentMoniker": "ver2\\Register.Designer.cs",
+              "ToolTip": "E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\Register.Designer.cs",
+              "RelativeToolTip": "ver2\\Register.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T09:20:31.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Main.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\Main.cs",
+              "RelativeDocumentMoniker": "ver2\\Main.cs",
+              "ToolTip": "E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\Main.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "ver2\\Main.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T09:56:18.84Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Settings.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\Settings.cs",
+              "RelativeDocumentMoniker": "ver2\\Settings.cs",
+              "ToolTip": "E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\Settings.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "ver2\\Settings.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T09:55:37.395Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\User.cs",
+              "RelativeDocumentMoniker": "ver2\\User.cs",
+              "ToolTip": "E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\User.cs",
+              "RelativeToolTip": "ver2\\User.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAAAAYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T09:28:37.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StartScreen.cs",
+              "DocumentMoniker": "E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\StartScreen.cs",
+              "RelativeDocumentMoniker": "ver2\\StartScreen.cs",
+              "ToolTip": "E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\StartScreen.cs",
+              "RelativeToolTip": "ver2\\StartScreen.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T09:21:20.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Main.cs",
+              "DocumentMoniker": "E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\Main.cs",
+              "RelativeDocumentMoniker": "ver2\\Main.cs",
+              "ToolTip": "E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\Main.cs",
+              "RelativeToolTip": "ver2\\Main.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T09:21:05.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "StartScreen.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\StartScreen.cs",
+              "RelativeDocumentMoniker": "ver2\\StartScreen.cs",
+              "ToolTip": "E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\StartScreen.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "ver2\\StartScreen.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T09:55:38.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Register.cs",
+              "DocumentMoniker": "E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\Register.cs",
+              "RelativeDocumentMoniker": "ver2\\Register.cs",
+              "ToolTip": "E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\Register.cs",
+              "RelativeToolTip": "ver2\\Register.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAEsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T09:21:11.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Top.cs",
+              "DocumentMoniker": "E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\Top.cs",
+              "RelativeDocumentMoniker": "ver2\\Top.cs",
+              "ToolTip": "E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\Top.cs",
+              "RelativeToolTip": "ver2\\Top.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T09:21:25.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Settings.cs",
+              "DocumentMoniker": "E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\Settings.cs",
+              "RelativeDocumentMoniker": "ver2\\Settings.cs",
+              "ToolTip": "E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\Settings.cs",
+              "RelativeToolTip": "ver2\\Settings.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAADAAAABuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T09:21:16.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "StartScreen.Designer.cs",
+              "DocumentMoniker": "E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\StartScreen.Designer.cs",
+              "RelativeDocumentMoniker": "ver2\\StartScreen.Designer.cs",
+              "ToolTip": "E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\StartScreen.Designer.cs",
+              "RelativeToolTip": "ver2\\StartScreen.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T09:20:45.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Top.Designer.cs",
+              "DocumentMoniker": "E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\Top.Designer.cs",
+              "RelativeDocumentMoniker": "ver2\\Top.Designer.cs",
+              "ToolTip": "E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\Top.Designer.cs",
+              "RelativeToolTip": "ver2\\Top.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T09:20:48.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Main.Designer.cs",
+              "DocumentMoniker": "E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\Main.Designer.cs",
+              "RelativeDocumentMoniker": "ver2\\Main.Designer.cs",
+              "ToolTip": "E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\Main.Designer.cs",
+              "RelativeToolTip": "ver2\\Main.Designer.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T09:20:25.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Settings.Designer.cs",
+              "DocumentMoniker": "E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\Settings.Designer.cs",
+              "RelativeDocumentMoniker": "ver2\\Settings.Designer.cs",
+              "ToolTip": "E:\\!\u0420\u041F\u041C\\\u041A\u0423\u0420\u0421\u041E\u0412\u041E\u0419 \u041F\u0420\u041E\u0415\u041A\u0422\\ver2\\ver2\\Settings.Designer.cs",
+              "RelativeToolTip": "ver2\\Settings.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T09:20:42.077Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
